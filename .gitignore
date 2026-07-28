@@ -3,3 +3,5 @@ __pycache__/
 *.pyc
 .streamlit/secrets.toml
 .env
+data/raw/train.csv
+outputs/models/random_forest_sales_model.pkl
